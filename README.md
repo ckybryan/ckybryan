@@ -1,8 +1,8 @@
 <a href="https://tokens.ci/u/ckybryan">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://tokens.ci/api/embed/ckybryan/svg?theme=dark&template=minimal&tokens=compact&cost=compact">
-    <source media="(prefers-color-scheme: light)" srcset="https://tokens.ci/api/embed/ckybryan/svg?theme=light&template=minimal&tokens=compact&cost=compact">
-    <img alt="Tokens Stats" width="100%" src="https://tokens.ci/api/embed/ckybryan/svg?theme=light&template=minimal&tokens=compact&cost=compact">
+    <source media="(prefers-color-scheme: dark)" srcset="https://tokens.ci/api/embed/ckybryan/svg?theme=dark&template=minimal&rank=percent&tokens=compact&cost=compact">
+    <source media="(prefers-color-scheme: light)" srcset="https://tokens.ci/api/embed/ckybryan/svg?theme=light&template=minimal&rank=percent&tokens=compact&cost=compact">
+    <img alt="Tokens Stats" width="100%" src="https://tokens.ci/api/embed/ckybryan/svg?theme=light&template=minimal&rank=percent&tokens=compact&cost=compact">
   </picture>
 </a>
 
